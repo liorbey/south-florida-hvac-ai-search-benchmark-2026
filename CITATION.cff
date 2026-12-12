@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you cite this South Florida HVAC AI Search dataset, please cite it as below."
+title: "2026 South Florida HVAC AI Search Visibility Benchmark (40 Licensed Contractors)"
+authors:
+  - family-names: "Beyderman"
+    given-names: "Lior"
+    affiliation: "Named & Booked (Fort Lauderdale, FL)"
+date-released: "2026-12-11"
+url: "https://namedandbooked.com/research/south-florida-hvac-aeo-benchmark-2026"
+repository-code: "https://github.com/liorbey/south-florida-hvac-ai-search-benchmark-2026"
+license: "CC-BY-4.0"
